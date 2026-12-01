@@ -7,13 +7,13 @@
 <p align="center">Currently coding in Java and picking up test automation. Cut my teeth on C and Assembly.</p>
 
 <p align="center">
-	Maintaining CLI tools (<a href="https://github.com/b1sted/textfetch">textfetch</a>, <a href="https://github.com/b1sted/vlsx">vlsx</a>) packaged via
+	Building and packaging a growing collection of tools and projects via
 	<a href="https://packages.basted.dev">packages.basted.dev</a> (APT · RPM · Arch · Termux) and
 	<a href="https://github.com/b1sted/homebrew-tap">Homebrew</a>.
 </p>
 
 <p align="center">
 	<a href="https://github.com/b1sted-labs">🎓 University Projects</a> ·
-	<a href="https://basted.ru">🌐 Personal Website</a> ·
+	<a href="https://basted.dev">🌐 Personal Website</a> (<a href="https://basted.ru">RU</a>) ·
 	<a href="https://docs.basted.ru">📚 Lecture Notes</a>
 </p>
