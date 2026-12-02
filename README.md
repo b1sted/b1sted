@@ -9,7 +9,8 @@
 <p align="center">
 	Building and packaging a growing collection of tools and projects via
 	<a href="https://packages.basted.dev">packages.basted.dev</a> (APT · RPM · Arch · Termux) and
-	<a href="https://github.com/b1sted/homebrew-tap">Homebrew</a>.
+	<a href="https://github.com/b1sted/homebrew-tap">Homebrew</a>, with a Russian mirror at
+	<a href="https://packages.basted.ru">packages.basted.ru</a>.
 </p>
 
 <p align="center">
